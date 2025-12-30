@@ -1,0 +1,15 @@
+{
+  "id": "dankcommandticker",
+  "name": "Dank Command Ticker",
+  "description": "Scrolling status widget fed by text/file/command, with click/scroll actions.",
+  "version": "0.2.0",
+  "author": "enqack",
+  "type": "widget",
+  "component": "main.qml",
+  "settings": "settings.qml",
+  "permissions": [
+    "settings_read",
+    "settings_write",
+    "process_exec"
+  ]
+}
